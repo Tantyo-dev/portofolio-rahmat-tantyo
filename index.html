@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rahmat Tantyo portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a Meta Ads and performance marketing specialist. A white page with an orange-red accent, a dark pill navigation bar, a big centred greeting headline over a photo on an orange circle, a dark rounded services section with three cards, a timeline of work experience and a why-hire-me section with results. Like a modern freelancer or personal brand landing page.">
+<meta name="claude:search" content="A personal portfolio website for a Meta Ads and performance marketing specialist. A white page with an orange-red accent, a dark pill navigation bar, a big centred greeting headline over a photo on an orange circle, a dark rounded services section with three cards, a featured landing page project, a timeline of work experience and a why-hire-me section with results. Like a modern freelancer or personal brand landing page.">
 <meta name="description" content="Rahmat Tantyo, Ads Specialist. Meta Ads, Click-to-WhatsApp, lead generation and full-funnel analysis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,6 +88,32 @@ img{max-width:100%}
 .mini small{font-size:12px;color:#555}
 .arrow{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:#3a3a3e;display:grid;place-items:center;color:#fff;font-size:20px}
 .card.hot .arrow{background:var(--or)}
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--soft);border-radius:32px;padding:clamp(20px,3.5vw,44px)}
+.brw{background:#fff;color:#171717;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.35);border:1px solid #e4e4e7}
+.brw .tb{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#f1f1f3;font-size:12px;color:#666}
+.brw .tb i{width:10px;height:10px;border-radius:50%;background:#d4d4d8}
+.brw .tb span{margin-left:10px;background:#fff;border-radius:99px;padding:3px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brw .shot{display:block;width:100%;height:auto;object-fit:contain}
+.brw.has .pg,.brw.has .pk{display:none}
+.brw .pg{padding:22px;background:linear-gradient(160deg,#0f2a4a,#123a63);color:#fff}
+.brw .pill{display:inline-block;font-size:12px;background:rgba(255,255,255,.15);border-radius:99px;padding:3px 10px}
+.brw h4{font-family:Urbanist,sans-serif;font-size:clamp(20px,2.4vw,28px);line-height:1.1;margin:12px 0 8px}
+.brw .pr{display:flex;align-items:baseline;gap:10px;margin:10px 0 14px}
+.brw .pr s{opacity:.6;font-size:14px}
+.brw .pr b{font-family:Urbanist,sans-serif;font-size:26px;color:#ffd166}
+.brw .pb{display:flex;gap:8px;flex-wrap:wrap}
+.brw .pb span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:99px;background:var(--or)}
+.brw .pb span.g{background:#25d366;color:#0b2b16}
+.brw .pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:14px 22px 20px;font-size:12px}
+.brw .pk div{background:#f6f6f7;border-radius:10px;padding:8px}
+.brw .pk b{display:block;font-size:13px}
+.proj h3{font-size:clamp(24px,3vw,34px)}
+.proj .po{color:var(--or);font-weight:600;margin:8px 0 12px}
+.proj p{color:var(--mut);margin:0 0 16px}
+.proj .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.proj .tags span{font-size:13px;padding:5px 12px;border-radius:99px;border:1px solid var(--rule)}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.brw .pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sec{padding-block:clamp(48px,6vw,88px)}
 .sec h2.c{text-align:center;font-size:clamp(32px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
 .it{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1.6fr);align-items:start}
@@ -139,7 +165,7 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
 </head>
 <body>
 <div class="nav"><div class="bar">
-  <div class="side"><a href="#home" class="on">Home</a><a href="#services">Services</a><a href="#experience" class="x">Experience</a></div>
+  <div class="side"><a href="#home" class="on">Home</a><a href="#services">Services</a><a href="#projects" class="x">Projects</a><a href="#experience" class="x">Experience</a></div>
   <div class="logo"><i>R</i>Rahmat Tantyo</div>
   <div class="side r"><a href="#why" class="x">Results</a><a href="#education" class="x">Education</a><a href="#contact">Contact</a></div>
   <div class="mob"><a href="#services">Services</a><a href="#contact" class="on">Contact</a></div>
@@ -211,6 +237,30 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
   </div>
 </div></section>
 
+<section id="projects" class="sec"><div class="wrap">
+  <h2 class="c">Featured <span class="acc">Project</span></h2>
+  <div class="proj">
+    <a class="brw" href="https://jagokeuanganbisnis.com/lp/fsb" target="_blank" rel="noopener" aria-label="Open the Workshop Budgeting 2027 landing page" style="text-decoration:none">
+      <div class="tb"><i></i><i></i><i></i><span>jagokeuanganbisnis.com/lp/fsb</span></div>
+      <img class="shot" src="lp-fsb.jpg" alt="Screenshot of the Workshop Budgeting 2027 landing page" hidden>
+      <div class="pg">
+        <span class="pill">Workshop Budgeting 2027 · Offline, Jakarta</span>
+        <h4>Target Bisnis 2027 Sudah Ada. Budget-nya Sudah Dihitung?</h4>
+        <div class="pr"><s>Rp350.000</s><b>Rp250.000</b><small>early bird</small></div>
+        <div class="pb"><span>Pilih Paket &amp; Daftar</span><span class="g">Tanya via WhatsApp</span></div>
+      </div>
+      <div class="pk"><div><b>Personal</b>Rp250rb</div><div><b>Group 3</b>Rp600rb</div><div><b>Group 5</b>Rp900rb</div><div><b>Platinum</b>Rp1,5jt</div></div>
+    </a>
+    <div>
+      <h3>Workshop Budgeting 2027 landing page</h3>
+      <div class="po">jagokeuanganbisnis.com · Dec 2026 event</div>
+      <p>Landing page for an offline business budgeting workshop in Jakarta, aimed at business owners and non-finance managers. It takes visitors from the headline to early-bird pricing, package options, a gallery of past sessions and an FAQ, with every section pointing to registration or a WhatsApp chat.</p>
+      <div class="tags"><span>Landing page</span><span>Event registration</span><span>WhatsApp CTA</span><span>Package pricing</span></div>
+      <a class="btn o" href="https://jagokeuanganbisnis.com/lp/fsb" target="_blank" rel="noopener">Visit landing page ↗</a>
+    </div>
+  </div>
+</div></section>
+
 <section id="experience" class="sec"><div class="wrap">
   <h2 class="c">My Work <span class="acc">Experience</span></h2>
   <div id="tl"></div>
@@ -263,6 +313,7 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
 
 <script>
 {
+{const sh=document.querySelector("img.shot");if(sh){const on=()=>{sh.hidden=false;sh.closest(".brw").classList.add("has")};if(sh.complete&&sh.naturalWidth)on();else sh.addEventListener("load",on)}}
 for(const img of document.querySelectorAll("img.ph")){
   const svg=img.nextElementSibling;
   const ok=()=>{img.hidden=false;if(svg)svg.style.display="none"};
