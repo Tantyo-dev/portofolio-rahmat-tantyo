@@ -114,6 +114,28 @@ img{max-width:100%}
 .proj .tags span{font-size:13px;padding:5px 12px;border-radius:99px;border:1px solid var(--rule)}
 @media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.brw .pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bwall{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 auto clamp(28px,4vw,44px);max-width:900px}
+.bwall img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--rule);background:#fff}
+.bsub{text-align:center;color:var(--mut);max-width:60ch;margin:-18px auto 26px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:18px}
+.bc{background:var(--soft);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.bc .top{display:flex;align-items:center;gap:12px}
+.bc .top img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid var(--rule);flex:none}
+.bc h3{font-size:20px}
+.bc .k{font-size:13px;color:var(--mut)}
+.bc .hl b{display:block;font-family:Urbanist,sans-serif;font-size:34px;line-height:1;color:var(--or)}
+.bc .hl span{font-size:14px;font-weight:600}
+.bc ul{margin:0;padding-left:1.1em;color:var(--mut);font-size:14px}
+.bc li{margin:3px 0}
+.bc button{margin-top:auto;align-self:flex-start;font:600 14px Inter,sans-serif;background:none;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
+.bc button:hover,.bc button:focus-visible{background:var(--or);border-color:var(--or);color:#fff;outline:none}
+dialog.bd{border:0;border-radius:20px;padding:0;max-width:min(1000px,94vw);width:100%;background:var(--bg);color:var(--ink)}
+dialog.bd::backdrop{background:rgba(0,0,0,.7)}
+.bd .bh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg)}
+.bd .bh button{border:0;background:var(--soft);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.bd .bb{padding:18px;display:grid;gap:14px}
+.bd .bb img{width:100%;height:auto;border-radius:12px;border:1px solid var(--rule)}
+.bd .bb small{color:var(--mut)}
 .sec{padding-block:clamp(48px,6vw,88px)}
 .sec h2.c{text-align:center;font-size:clamp(32px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
 .it{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1.6fr);align-items:start}
@@ -165,7 +187,7 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
 </head>
 <body>
 <div class="nav"><div class="bar">
-  <div class="side"><a href="#home" class="on">Home</a><a href="#services">Services</a><a href="#projects" class="x">Projects</a><a href="#experience" class="x">Experience</a></div>
+  <div class="side"><a href="#home" class="on">Home</a><a href="#services">Services</a><a href="#projects" class="x">Projects</a><a href="#brands" class="x">Brands</a><a href="#experience" class="x">Experience</a></div>
   <div class="logo"><i>R</i>Rahmat Tantyo</div>
   <div class="side r"><a href="#why" class="x">Results</a><a href="#education" class="x">Education</a><a href="#contact">Contact</a></div>
   <div class="mob"><a href="#services">Services</a><a href="#contact" class="on">Contact</a></div>
@@ -261,6 +283,14 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
   </div>
 </div></section>
 
+<section id="brands" class="sec"><div class="wrap">
+  <h2 class="c">Brands I Handled at <span class="acc">ComBo</span></h2>
+  <p class="bsub">16 brands across fashion, food, education, health and e-commerce during my Meta Ads internship at Commerce Boost (May–Aug 2026). Highlights below, straight from Ads Manager.</p>
+  <div class="bwall" id="bwall"></div>
+  <div class="bgrid" id="bgrid"></div>
+</div></section>
+<dialog class="bd" id="bd"><div class="bh"><b id="bdt"></b><button type="button" aria-label="Close" onclick="this.closest('dialog').close()">✕</button></div><div class="bb" id="bdb"></div></dialog>
+
 <section id="experience" class="sec"><div class="wrap">
   <h2 class="c">My Work <span class="acc">Experience</span></h2>
   <div id="tl"></div>
@@ -328,7 +358,7 @@ const jobs=[
   "154 paid registrations, 80.6% attendance and 16 backend deals worth Rp 133.5M (3.06x backend ROAS).",
   "Built monthly and per-event reports and worked with creative and sales teams on lead quality."]],
  ["Commerce Boost (COMBO)","May 2026 – Aug 2026","Performance Marketing Specialist (Intern)",[
-  "Assisted on 15+ Meta Ads client accounts and 30+ campaigns across Sales, Leads, Traffic and Engagement.",
+  "Assisted on 16 Meta Ads client accounts and 30+ campaigns across Sales, Leads, Traffic and Engagement.",
   "Contributed to 1,000+ conversions on Rp 60M+ ad spend.",
   "Analyzed CTR, CPC, CPM, CPA, CVR, ROAS and ROI, ran A/B tests and prepared weekly scaling recommendations."]],
  ["BCA Finance","May 2022 – Jan 2024","Relationship Officer",[
@@ -339,6 +369,26 @@ const jobs=[
   "Prepared abalone cultivation media, monitored larvae health and kept lab routines precise."]]
 ];
 document.getElementById("tl").innerHTML=jobs.map(([c,w,r,l])=>`<div class="it"><div class="co"><h3>${c}</h3><div>${w}</div></div><div class="dot"><i></i></div><div class="role"><h3>${r}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>`).join("");
+
+const allB=[["cottonflair","Cotton Flair"],["dapuraqiqah","Dapur Aqiqah"],["dillafisa","Dillafisa"],["ditproitb","Ditpro ITB"],["dvxmedical","DVX Medical"],["eec","English Explorers Course"],["famehara","Famehara"],["fulltime","Fulltime"],["golfellas","Golfellas"],["hemline","Hemline Project"],["sagira","Sagira Pictures"],["smulguds","Smulguds"],["studior","Studior"],["stylica","Stylica"],["uyakuya","Uya Kuya"],["ynperfumery","YN Perfumery"]];
+document.getElementById("bwall").innerHTML=allB.map(([k,n])=>`<img src="brands/logo-${k}.jpg" alt="${n}" title="${n}" loading="lazy" width="64" height="64">`).join("");
+const best=[
+ ["ditproitb","Ditpro ITB","Professional education · WhatsApp leads","779","WhatsApp conversations in June",["Rp 2,278 per conversation vs. Rp 50,000 target","13x the 60-chat target on a Rp 1.77M spend"],1,"Jun 2026"],
+ ["uyakuya","Uya Kuya","Creator · Engagement & profile visits","1.3M","post engagements in July",["37,488 profile visits at Rp 53 (target Rp 100)","7.39% CTR, up from 647K engagements in June"],2,"Jul 2026"],
+ ["eec","English Explorers Course","Education · WhatsApp leads","402","WhatsApp conversations in June",["Rp 9,616 per conversation vs. Rp 30,000 target","4x the 100-chat target, held at 391 in July"],1,"Jun 2026"],
+ ["stylica","Stylica","Fashion e-commerce · Sales","11.67x","purchase ROAS (retargeting), July",["31 website purchases in July, up from 18 in June","2,031 landing page views from the traffic campaign"],2,"Jul 2026"],
+ ["golfellas","Golfellas","Golf e-commerce · Traffic & sales","8.06%","link CTR in June",["11,892 link clicks at Rp 83 (target Rp 100)","8.47x purchase ROAS on the retargeting campaign"],1,"Jun 2026"],
+ ["dapuraqiqah","Dapur Aqiqah","Aqiqah catering, Bandung · Traffic","Rp 107","per link click in June",["37,210 link clicks, 4.6x the 8,000 target","5.88% CTR, steady at Rp 106 in July"],1,"Jun 2026"],
+ ["famehara","Famehara","Fashion · Instagram profile visits","11,973","profile visits, Jul–Aug",["Rp 248 per visit vs. Rp 1,000 target","4x the 3,000-visit target"],1,"Jul–Aug 2026"],
+ ["sagira","Sagira Pictures","Baby & family photography, Bandung","548","WhatsApp conversations in June",["About Rp 6,300 per conversation vs. Rp 25,000 target","4.5x the 120-chat target"],1,"Jun 2026"]
+];
+document.getElementById("bgrid").innerHTML=best.map(([k,n,c,h,l,pts],i)=>`<article class="bc"><div class="top"><img src="brands/logo-${k}.jpg" alt="" loading="lazy" width="48" height="48"><div><h3>${n}</h3><div class="k">${c}</div></div></div><div class="hl"><b>${h}</b><span>${l}</span></div><ul>${pts.map(x=>`<li>${x}</li>`).join("")}</ul><button type="button" data-i="${i}">See brief &amp; dashboard</button></article>`).join("");
+const bd=document.getElementById("bd");
+document.getElementById("bgrid").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;const [k,n,,,,,d,per]=best[b.dataset.i];
+ document.getElementById("bdt").textContent=n+" · Meta Ads";
+ document.getElementById("bdb").innerHTML=`<small>Client brief</small><img src="brands/brief-${k}.jpg" alt="${n} Meta Ads brief"><small>Ads Manager results, ${per}</small><img src="brands/db-${k}-${d}.jpg" alt="${n} Ads Manager dashboard, ${per}">`;
+ bd.showModal()});
+bd.addEventListener("click",e=>{if(e.target===bd)bd.close()});
 
 const sk=["Meta Ads Manager","Click-to-WhatsApp","CBO & ABO","Lookalike Audiences","A/B Testing","Looker Studio","Google Ads","Boosterin CRM","AI for Ad Copy"];
 document.getElementById("sk").innerHTML=sk.map(x=>`<span>${x}</span>`).join("");
