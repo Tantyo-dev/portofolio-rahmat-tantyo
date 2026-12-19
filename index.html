@@ -139,7 +139,9 @@ dialog.bd::backdrop{background:rgba(0,0,0,.7)}
 .proj+.proj{margin-top:24px}
 .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#171717;display:block}
-.proj .lg{display:block;width:96px;height:96px;border-radius:20px;object-fit:cover;margin-bottom:16px;border:1px solid var(--rule);background:#fff}
+.proj .brand{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.proj .brand span{font-family:Urbanist,sans-serif;font-weight:700;font-size:clamp(24px,2.6vw,32px)}
+.proj .lg{display:block;width:96px;height:96px;flex:none;border-radius:20px;object-fit:cover;border:1px solid var(--rule);background:#fff}
 .sec{padding-block:clamp(48px,6vw,88px)}
 .sec h2.c{text-align:center;font-size:clamp(32px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
 .it{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1.6fr);align-items:start}
@@ -267,7 +269,7 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
   <h2 class="c">Featured <span class="acc">Projects</span></h2>
   <div class="proj">
     <div>
-      <img class="lg" src="luminlens/logo.jpg" alt="Luminlens logo" width="96" height="96">
+      <div class="brand"><img class="lg" src="luminlens/logo.jpg" alt="" width="96" height="96"><span>Luminlens</span></div>
       <div class="vids"><video src="luminlens/video-1.mp4" poster="luminlens/poster-1.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 1"></video><video src="luminlens/video-2b.mp4" poster="luminlens/poster-2b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 2"></video><video src="luminlens/video-3b.mp4" poster="luminlens/poster-3b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 3"></video></div>
     </div>
     <div>
