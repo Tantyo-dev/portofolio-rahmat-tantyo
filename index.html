@@ -137,11 +137,9 @@ dialog.bd::backdrop{background:rgba(0,0,0,.7)}
 .bd .bb img{width:100%;height:auto;border-radius:12px;border:1px solid var(--rule)}
 .bd .bb small{color:var(--mut)}
 .proj+.proj{margin-top:24px}
-.vid{aspect-ratio:16/9;border-radius:18px;background:radial-gradient(circle at 30% 30%,#3a3a3e,#171717);color:#fff;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}
-.vid .pl{width:72px;height:72px;border-radius:50%;background:var(--or);display:grid;place-items:center;margin:0 auto 12px}
-.vid .pl::before{content:"";border-left:22px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
-.vid b{font-family:Urbanist,sans-serif;font-size:clamp(22px,3vw,32px);display:block}
-.vid small{color:#c5c6cc}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#171717;display:block}
+.po .lg{width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;border:1px solid var(--rule)}
 .sec{padding-block:clamp(48px,6vw,88px)}
 .sec h2.c{text-align:center;font-size:clamp(32px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
 .it{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1.6fr);align-items:start}
@@ -288,12 +286,12 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
     </div>
   </div>
   <div class="proj">
-    <div class="vid" role="img" aria-label="Luminlens AI video"><div><span class="pl"></span><b>Luminlens</b><small>AI video</small></div></div>
+    <div class="vids"><video src="luminlens/video-1.mp4" poster="luminlens/poster-1.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 1"></video><video src="luminlens/video-2.mp4" poster="luminlens/poster-2.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 2"></video><video src="luminlens/video-3.mp4" poster="luminlens/poster-3.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 3"></video></div>
     <div>
       <h3>AI video for Luminlens</h3>
-      <div class="po">Luminlens · AI video production</div>
-      <p>Created AI-generated video content for the Luminlens brand.</p>
-      <div class="tags"><span>AI video</span><span>Ad creative</span><span>Brand content</span></div>
+      <div class="po"><img class="lg" src="luminlens/logo.jpg" alt="" width="28" height="28">Luminlens eyewear · AI video production</div>
+      <p>Short vertical AI-generated videos for Luminlens eyewear, made as ad creatives: UGC-style product try-ons and reviews where the presenter shows off the frames.</p>
+      <div class="tags"><span>AI video</span><span>UGC-style ads</span><span>Vertical video</span><span>Eyewear</span></div>
     </div>
   </div>
 </div></section>
