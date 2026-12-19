@@ -139,7 +139,7 @@ dialog.bd::backdrop{background:rgba(0,0,0,.7)}
 .proj+.proj{margin-top:24px}
 .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#171717;display:block}
-.po .lg{width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;border:1px solid var(--rule)}
+.proj .lg{display:block;width:96px;height:96px;border-radius:20px;object-fit:cover;margin-bottom:16px;border:1px solid var(--rule);background:#fff}
 .sec{padding-block:clamp(48px,6vw,88px)}
 .sec h2.c{text-align:center;font-size:clamp(32px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
 .it{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1.6fr);align-items:start}
@@ -266,6 +266,16 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
 <section id="projects" class="sec"><div class="wrap">
   <h2 class="c">Featured <span class="acc">Projects</span></h2>
   <div class="proj">
+    <div class="vids"><video src="luminlens/video-1.mp4" poster="luminlens/poster-1.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 1"></video><video src="luminlens/video-2b.mp4" poster="luminlens/poster-2b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 2"></video><video src="luminlens/video-3b.mp4" poster="luminlens/poster-3b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 3"></video></div>
+    <div>
+      <img class="lg" src="luminlens/logo.jpg" alt="Luminlens logo" width="96" height="96">
+      <h3>AI video for Luminlens</h3>
+      <div class="po">Luminlens eyewear · AI video production</div>
+      <p>Short vertical AI-generated videos for Luminlens eyewear, made as ad creatives: UGC-style product try-ons and reviews where the presenter shows off the frames.</p>
+      <div class="tags"><span>AI video</span><span>UGC-style ads</span><span>Vertical video</span><span>Eyewear</span></div>
+    </div>
+  </div>
+  <div class="proj">
     <a class="brw" href="https://jagokeuanganbisnis.com/lp/fsb" target="_blank" rel="noopener" aria-label="Open the Workshop Budgeting 2027 landing page" style="text-decoration:none">
       <div class="tb"><i></i><i></i><i></i><span>jagokeuanganbisnis.com/lp/fsb</span></div>
       <img class="shot" src="lp-fsb.jpg" alt="Screenshot of the Workshop Budgeting 2027 landing page" hidden>
@@ -283,15 +293,6 @@ footer .sub{color:#c5c6cc;max-width:56ch;margin:14px 0 30px}
       <p>Landing page for an offline business budgeting workshop in Jakarta, aimed at business owners and non-finance managers. It takes visitors from the headline to early-bird pricing, package options, a gallery of past sessions and an FAQ, with every section pointing to registration or a WhatsApp chat.</p>
       <div class="tags"><span>Landing page</span><span>Event registration</span><span>WhatsApp CTA</span><span>Package pricing</span></div>
       <a class="btn o" href="https://jagokeuanganbisnis.com/lp/fsb" target="_blank" rel="noopener">Visit landing page ↗</a>
-    </div>
-  </div>
-  <div class="proj">
-    <div class="vids"><video src="luminlens/video-1.mp4" poster="luminlens/poster-1.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 1"></video><video src="luminlens/video-2b.mp4" poster="luminlens/poster-2b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 2"></video><video src="luminlens/video-3b.mp4" poster="luminlens/poster-3b.jpg" controls playsinline preload="none" aria-label="Luminlens AI video 3"></video></div>
-    <div>
-      <h3>AI video for Luminlens</h3>
-      <div class="po"><img class="lg" src="luminlens/logo.jpg" alt="" width="28" height="28">Luminlens eyewear · AI video production</div>
-      <p>Short vertical AI-generated videos for Luminlens eyewear, made as ad creatives: UGC-style product try-ons and reviews where the presenter shows off the frames.</p>
-      <div class="tags"><span>AI video</span><span>UGC-style ads</span><span>Vertical video</span><span>Eyewear</span></div>
     </div>
   </div>
 </div></section>
